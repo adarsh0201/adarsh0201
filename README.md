@@ -1,16 +1,4 @@
-## Hi there 👋
-
-<!--
-**adarsh0201/adarsh0201** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...# Hi, I'm Adarsh Kumar 👋
+# Hi, I'm Adarsh Kumar 👋
 
 ### Computer Science Undergraduate | Backend Development | AI/ML | Geospatial Intelligence
 
@@ -82,6 +70,3 @@ An Antarctic iceberg tracking and visualization project developed as part of Sma
 ## 🤝 Connect With Me
 
 [GitHub](https://github.com/adarsh0201)
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
